@@ -389,7 +389,7 @@ span.green{
     background-color: #111312;
     border-radius: 16px;
     border: 1px solid #242825;
-    max-width: 380px;
+    max-width: 400px;
     padding: 20px;
 }
 span.card-text-left{
@@ -409,6 +409,17 @@ span.card-text-right{
     font-size: 12px;
     font-weight: 100;
 }
+span.card-text-working{
+    display: inline-block;
+    float: right;
+    padding: 0 10px;
+    margin-left: auto;
+    white-space: nowrap;
+    color: #7FFF6E;
+    font-family: 'DM Mono', monospace;
+    font-size: 12px;
+    font-weight: 100;
+}
 span.card-text-right-planned{
     display: inline-block;
     float: right;
@@ -424,14 +435,17 @@ span.card-text-right-planned{
     color: #EDEFEA;
     font-family: "Syne", sans-serif;
     font-size: 36px;
-    font-weight: 600;
+    font-weight: 500;
+    max-width: 400px;
+    height: 85px;
 }
 .project-card p{
     color: #B9BEB7;
     font-family: "IBM Plex Sans", sans-serif;
     font-size: 16px;
     font-weight: 400;
-    max-width: 350px;
+    max-width: 400px;
+    height: 30%;
 }
 span.card-link{
     display: inline-block;
@@ -473,6 +487,17 @@ span.card-link a{
     border-radius: 8px;
     transition: all 0.3s ease;
     background-color: #242825;
+}
+.learning-skills-info{
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #111312;
+    border: 1px solid #343A35;
+    padding: 12px 22px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    background-color: #7FFF6E;
 }
 .next-skills-info{
     display: flex;
@@ -838,6 +863,8 @@ input[type=text], select, textarea{
     font-weight: 100;
     color: white;
     resize: vertical;
+    caret-color: #7FFF6E;
+    caret-shape: block;
 }
 input[type=email], textarea{
     width: 100%;
@@ -854,6 +881,8 @@ input[type=email], textarea{
     font-weight: 100;
     color: white;
     resize: vertical;
+    caret-color: #7FFF6E;
+    caret-shape: block;
 }
 select{
     width: 100%;
@@ -1063,6 +1092,11 @@ span.links-title{
 
 
 /* -- The below script is for footer -- */
+footer{
+    position: sticky;
+    bottom: 0;
+    z-index: 10;
+}
 .footer-main{
     display: flex;
     justify-content: space-between;
@@ -1090,7 +1124,8 @@ span.footer-status{
     font-size: 11px;
     font-family: "DM Mono", sans-serif;
     font-weight: normal;
-    white-space: nowrap;
+    margin: 0;
+
 }
 span.footer-dot{
     display: inline-block;
