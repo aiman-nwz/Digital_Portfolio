@@ -1170,9 +1170,15 @@ span.footer-maintenance-dot{
         padding-left: 20px;
         padding-right: 20px;
     }
+    nav span.site-name{
+        display: none;
+    }
     .footer-main{
         padding: 10px 20px;
         gap: 12px;
+    }
+    footer{
+        position: static;
     }
     .main-box{
         padding: 20px;
@@ -1191,7 +1197,7 @@ span.footer-maintenance-dot{
     .content-box {
         display: flex;
         flex-direction: column;
-        padding: 30px 10px;
+        padding: 60px 10px;
         margin: 0;
     }
     article{
@@ -1232,6 +1238,12 @@ span.footer-maintenance-dot{
     .index-terminal-bottom{
         display: flex;
         padding: 12px 16px;
+    }
+    .terminal-bottom-btns{
+        display: flex;
+        flex-direction: row;
+        gap: 5px;
+        overflow-x: auto;
     }
     .terminal-button{
         font-size: 12px;
@@ -1315,3 +1327,47 @@ span.footer-maintenance-dot{
         max-width: 100%;
     }
 }
+
+
+@media (max-width: 600px) {
+    /* Name scales with the screen: min 44px, max 68px */
+    .main-information h1 {
+        font-size: clamp(44px, 16vw, 68px);
+    }
+
+    /* Let the title box grow with its text */
+    .project-card h2 {
+        font-size: 28px;
+        height: auto;
+        margin-bottom: 16px;
+    }
+
+    /* Modules table: 3 columns with rows that line up */
+    .study-terminal-body {
+        display: grid;
+        grid-template-columns: auto 1fr auto;
+        grid-template-rows: repeat(5, auto);
+        grid-auto-flow: column;
+        gap: 10px 14px;
+        padding: 0 20px 14px;
+        font-size: 13px;
+    }
+
+    .study-terminal-body ul {
+        display: contents;
+    }
+
+    .study-terminal-body ul li,
+    .study-terminal-body ul h4,
+    .study-terminal-body ul.study-terminal-state li,
+    .study-terminal-body ul.study-terminal-state h4 {
+        padding: 0;
+        margin: 0;
+    }
+    .work-cards{
+        margin-right: 11%;
+    }
+
+
+}
+
