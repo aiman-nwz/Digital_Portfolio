@@ -929,6 +929,233 @@ input[type=submit]{
     cursor: pointer;
 }
 
+/* -- Projects page CSS is written below -- */
+
+
+.work-filter-btn{
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #C9CEC7;
+    border: 1px solid #343A35;
+    padding: 12px 22px;
+    border-radius: 99px;
+    transition: all 0.3s ease;
+    background-color: #0A0B0A;
+}
+.work-filter-btn a{
+    text-decoration: none;
+    color: #EDEFEA;
+}
+.work-filter-btn:active{
+    color: #0A0B0A;
+    background-color: #EDEFEA;
+}
+.work-filter-btn:active a{
+    color: #0A0B0A;
+}
+.filter-options{
+    display: flex;
+    padding: 20px 0;
+    margin: 0;
+    width: 1146px;
+}
+
+.project-cards-selection{
+    display: flex;
+    flex-direction: row;
+}
+.project-filter-cards{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.project-card-small{
+    display: inline-block;
+    background-color: #111312;
+    border-radius: 16px;
+    border: 1px solid #242825;
+    padding: 20px;
+
+}
+.project-card-small:active{
+    text-decoration: none;
+    border: 1px solid #7FFF6E;
+    border-radius: 16px;
+}
+span.project-card-small-title{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    color: #EDEFEA;
+    font-family: "Syne", sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    width: 450px;
+}
+span.project-card-name{
+    display: flex;
+    float: left;
+    max-width: 50%;
+}
+.project-card-small-status{
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    float: right;
+    max-width: 50%;
+}
+span.path-status-date{
+    display: flex;
+    float: left;
+    justify-content: center;
+    max-height: 15px;
+    padding: 5px 10px;
+    color: #959B94;
+    font-family: 'DM Mono', monospace;
+    font-size: 12px;
+    font-weight: 100;
+    border: 1px solid #343A35;
+    border-radius: 6px;
+}
+span.path-status-right{
+    display: flex;
+    float: right;
+    max-height: 15px;
+    justify-content: center;
+    padding: 5px 10px;
+    color: #7FFF6E;
+    font-family: 'DM Mono', monospace;
+    font-size: 12px;
+    font-weight: 100;
+    border: 1px solid #7FFF6E;
+    border-radius: 6px;
+}
+span.path-status-right-grey{
+    display: flex;
+    float: right;
+    max-height: 15px;
+    justify-content: center;
+    padding: 5px 10px;
+    color: #C9CEC7;
+    font-family: 'DM Mono', monospace;
+    font-size: 12px;
+    font-weight: 100;
+    border: 1px solid #343A35;
+    border-radius: 6px;
+}
+span.path-status-right-amber{
+    display: flex;
+    float: right;
+    max-height: 15px;
+    justify-content: center;
+    padding: 5px 10px;
+    color: #E3C77E;
+    font-family: 'DM Mono', monospace;
+    font-size: 12px;
+    font-weight: 100;
+    border: 1px solid #E3C77E;
+    border-radius: 6px;
+}
+
+.project-card-small p{
+    display: inline-block;
+    color: #B9BEB7;
+    font-family: "IBM Plex Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    max-width: 350px;
+    height: 30%;
+}
+
+.project-filter-cards-details{
+    display: flex;
+    padding: 0;
+    margin: 0;
+}
+.project-card-small-detail{
+    display: inline-block;
+    background-color: #111312;
+    border-radius: 16px;
+    border: 1px solid #242825;
+    padding: 30px;
+}
+.project-card-small-detail h1{
+    padding: 10px 0;
+    margin: 0;
+}
+.project-links{
+    display: flex;
+    gap: 5px;
+    padding: 0;
+    cursor: pointer;
+}
+.project-links a{
+    font-family: "IBM Plex Sans", sans-serif;
+    font-weight: 450;
+    font-size: 16px;
+    font-style: normal;
+    padding: 10px;
+}
+.project-card-small-detail p{
+    color: #C9CEC7;
+    font-family: "IBM Plex Sans", regular;
+    font-size: 16px;
+    font-weight: 300;
+    padding: 10px 0;
+}
+span.project-tech-stack{
+    display: flex;
+    gap: 5px;
+    padding-bottom: 20px;
+}
+span.stack-name{
+    display: flex;
+    float: left;
+    justify-content: center;
+    padding: 8px 10px;
+    margin: 0;
+    color: #C9CEC7;
+    font-family: 'DM Mono', monospace;
+    font-size: 12px;
+    font-weight: 100;
+    border: 1px solid #343A35;
+    border-radius: 6px;
+}
+
+/* Project teminal */
+.project-card-terminal{
+    display: inline-block;
+    background-color: #0A0B0A;
+    border: 1px solid #2A2D2B;
+    border-radius: 16px;
+    font-family: "DM Mono", regular;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.5;
+    width: 100%;
+}
+.project-terminal-top{
+    display: flex;
+    padding: 8px 16px;
+    align-items: center;
+    gap: 10px;
+    color: #C9CEC7;
+}
+.project-terminal-body{
+    padding: 14px 16px;
+    border-top: 1px solid #2A2D2B;
+    line-height: 1.7;
+    color: #C9CEC7;
+    font-size: 13px;
+}
+#digital_portfolio_card{
+    display: none;
+}
+#DTC_card{
+    display: none;
+}
+
 
 
 
@@ -1076,6 +1303,7 @@ span.links-title{
     transition: all 0.3s ease;
 }
 .email-btn {
+    display: inline-block;
     text-decoration: none;
     background-color: #7FFF6E;
     color: #111312;
@@ -1084,6 +1312,7 @@ span.links-title{
     border-radius: 8px;
     transition: all 0.3s ease;
     font-weight: bold;
+    -webkit-tap-highlight-color: transparent;
 }
 .btn:hover {
     color: #7FFF6E;
@@ -1161,7 +1390,9 @@ span.footer-maintenance-dot{
         padding-left: 40px;
         padding-right: 40px;
     }
-
+    .links{
+        -webkit-tap-highlight-color: transparent;
+    }
 }
 
 /* -- Mobile -- */
@@ -1207,6 +1438,9 @@ span.footer-maintenance-dot{
         padding: 5px;
         margin: 0;
         gap: 20px;
+    }
+    .links, a{
+        -webkit-tap-highlight-color: transparent;
     }
 
 
@@ -1364,10 +1598,10 @@ span.footer-maintenance-dot{
         padding: 0;
         margin: 0;
     }
-    .work-cards{
-        margin-right: 11%;
+    .about-card,
+    .learning-about-card{
+        max-width: 88%;
     }
-
 
 }
 
