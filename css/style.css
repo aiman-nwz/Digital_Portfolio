@@ -1156,6 +1156,287 @@ span.stack-name{
     display: none;
 }
 
+/* -- Case study (Stopping Distance Calculator) CSS is written below -- */
+.index-headings a{
+    text-decoration: none;
+}
+.project-headings-title{
+    display: flex;
+    flex-direction: column;
+    padding: 20px 10px;
+    margin: 0;
+    width: 1146px;
+}
+.project-headings-title h1{
+    display: inline-block;
+    font-family: "Syne", sans-serif;
+    color: #EDEFEA;
+    font-size: 72px;
+    font-weight: 800;
+    padding: 0;
+    margin: 0;
+    max-width: 100%;
+}
+.project-headings-title p{
+    display: inline-block;
+    font-family: "IBM Plex Sans";
+    color: #C9CEC7;
+    font-size: 21px;
+    font-weight: 300;
+    width: 60%;
+}
+.stack-used{
+    font-family: 'DM Mono', regular;
+    font-size: 12px;
+    font-weight: 200;
+    color: #959B94;
+    padding: 0;
+}
+.project-information-learning{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    max-width: 95%;
+    margin: 40px 0;
+    font-family: "IBM Plex Sans", regular;
+    font-size: 13px;
+    font-weight: 400;
+    border: 1px solid #2A2D2B;
+    border-radius: 12px;
+    background-color: #111312;
+}
+.project-information-learning h3{
+    font-family: "DM Mono", regular;
+    color: #959B94;
+    font-size: 11px;
+    font-weight: 400;
+}
+.project-information-learning p{
+    color: #EDEFEA;
+    font-size: 15px;
+    line-height: 1.1;
+}
+.project-info-sub-heading{
+    border-right: 1px solid #2A2D2B;
+    padding: 10px 20px;
+    width: 250px;
+}
+.project-info-sub-heading-last{
+    padding: 10px 20px;
+    width: 250px;
+}
+.sub-title{
+    max-width: 95%;
+    margin: 0;
+    padding: 0;
+    font-family: Syne;
+    font-size: 36px;
+    font-weight: 730;
+    color: #EDEFEA;
+}
+.project-idea-info{
+    width: 72%;
+    padding: 0 10px;
+    font-family: "IBM Plex Sans", regular;
+    font-weight: 300;
+    font-size: 20px;
+    color: #C9CEC7;
+}
+
+.project-working-info-card{
+    display: inline-block;
+    background-color: #111312;
+    border-radius: 16px;
+    border: 1px solid #242825;
+    max-width: 400px;
+    padding: 20px;
+}
+span.project-text-left{
+    color: #7FFF6E;
+    font-family: 'DM Mono', monospace;
+    font-size: 13px;
+    font-weight: 100;
+    padding: 0;
+}
+.project-working-info-card h2{
+    color: #EDEFEA;
+    font-family: "Syne", sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    padding: 0;
+    height: 25px;
+}
+.project-working-info-card p{
+    color: #B9BEB7;
+    font-family: "IBM Plex Sans", sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    max-width: 400px;
+    height: 30%;
+}
+
+.project-work-info-terminal{
+    display: inline-block;
+    background-color: #111312;
+    border: 1px solid #2A2D2B;
+    border-radius: 16px;
+    font-family: "DM Mono", regular;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.5;
+    width: 80%;
+}
+.project-assumption-card{
+    display: inline-block;
+    padding: 0;
+    width: 40%;
+}
+span.assumption-card-text-left{
+    color: #959B94;
+    font-family: 'DM Mono', monospace;
+    font-size: 12px;
+    font-weight: 100;
+}
+span.assumption-card-text-right{
+    display: inline-block;
+    float: right;
+    padding: 0 10px;
+    margin-left: auto;
+    white-space: nowrap;
+    color: #EDEFEA;
+    font-family: 'DM Mono', monospace;
+    font-size: 13px;
+    font-weight: 300;
+}
+.project-assumption-card p{
+    color: #959B94;
+    font-family: "IBM Plex Sans", sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    max-width: 350px;
+    border-bottom: 1px solid #242825;
+    padding-left: 10px;
+    padding-bottom: 10px;
+}
+p.last-line{
+    border-bottom: none;
+}
+p.first-line{
+    padding-left: 0;
+}
+.warning-info{
+    color: #959B94;
+    font-family: "IBM Plex Sans", sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+}
+
+.project-limits-card{
+    display: inline-block;
+    background-color: #111312;
+    border-radius: 16px;
+    border: 1px solid #242825;
+    width: 50%;
+    padding: 20px 20px;
+}
+.project-limits-card h2{
+    color: #EDEFEA;
+    font-family: "Syne", sans-serif;
+    font-size: 15px;
+    font-weight: 300;
+    height: 15px;
+}
+.project-limits-card ul{
+    color: #B9BEB7;
+    font-family: "IBM Plex Sans", sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.8;
+    height: 30%;
+    padding-left: 30px;
+}
+.cs-horz-line{
+    height: 2px;
+}
+
+.project-next-button{
+    display: inline-block;
+    border-radius: 16px;
+    border: 1px solid #242825;
+    width: 50%;
+    padding: 10px;
+    text-decoration: none;
+}
+.project-next-button p{
+    color: #EDEFEA;
+    font-family: Syne;
+    font-size: 20px;
+    font-weight: 700;
+}
+.project-text-right{
+    float: right;
+    color: #EDEFEA;
+    font-family: Syne;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+span.project-text-link-right ,
+span.project-text-link-left{
+    display: inline-block;
+    padding: 0;
+    margin-left: auto;
+    white-space: nowrap;
+    color: #959B94;
+    font-family: 'DM Mono', monospace;
+    font-size: 12px;
+    font-weight: 100;
+}
+span.project-text-link-left{
+    float: left;
+}
+span.project-text-link-right{
+    float: right;
+}
+
+
+/* -- Case study (Doctor, Therapist & Coach) CSS is written below -- */
+
+.project-working-pic-card img{
+    display: inline-block;
+    background-color: #111312;
+    width: 100%;
+    height: auto;
+    border: 2px dotted #242825;
+    border-radius: 16px;
+    padding: 0;
+}
+.project-work-tree-terminal{
+    display: inline-block;
+    background-color: #111312;
+    border: 1px solid #2A2D2B;
+    border-radius: 16px;
+    font-family: "DM Mono", regular;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.5;
+    width: 100%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
